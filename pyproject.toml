@@ -12,6 +12,9 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["src/getmelearned"]
 
+[project.scripts]
+getmelearned = "getmelearned.cli:main"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
