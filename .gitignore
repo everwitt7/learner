@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Blueprints (moving elsewhere later)
+blueprints/
